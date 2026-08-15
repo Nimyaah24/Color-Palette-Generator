@@ -1,6 +1,4 @@
-/* =========================
-   RESET
-========================= */
+/*  RESET */
 
 * {
     margin: 0;
@@ -9,9 +7,7 @@
 }
 
 
-/* =========================
-   BODY
-========================= */
+/*  BODY */
 
 body {
 
@@ -35,9 +31,7 @@ body {
 }
 
 
-/* =========================
-   NAVBAR
-========================= */
+/*  NAVBAR */
 
 .navbar {
 
@@ -115,9 +109,7 @@ body {
 }
 
 
-/* =========================
-   MAIN
-========================= */
+/*  MAIN */
 
 main {
 
@@ -129,9 +121,7 @@ main {
 }
 
 
-/* =========================
-   HERO
-========================= */
+/*  HERO */
 
 .hero {
 
@@ -142,27 +132,6 @@ main {
 }
 
 
-.badge {
-
-    display: inline-block;
-
-    padding: 8px 16px;
-
-    border-radius: 30px;
-
-    background:
-        rgba(255,255,255,0.05);
-
-    border:
-        1px solid
-        rgba(255,255,255,0.1);
-
-    color: #aaa;
-
-    font-size: 12px;
-
-    margin-bottom: 25px;
-}
 
 
 .hero h1 {
@@ -215,9 +184,7 @@ main {
 }
 
 
-/* =========================
-   PALETTE
-========================= */
+/* PALETTE */
 
 .palette-section {
 
@@ -333,9 +300,7 @@ main {
 }
 
 
-/* =========================
-   GENERATE BUTTON
-========================= */
+/* GENERATE BUTTON */
 
 .generate-btn {
 
@@ -394,96 +359,8 @@ main {
 }
 
 
-/* =========================
-   INFO
-========================= */
 
-.info-section {
-
-    display: grid;
-
-    grid-template-columns:
-        repeat(3, 1fr);
-
-    gap: 18px;
-
-    padding-bottom: 100px;
-}
-
-
-.info-card {
-
-    padding: 30px;
-
-    border-radius: 16px;
-
-    background:
-        rgba(255,255,255,0.035);
-
-    border:
-        1px solid
-        rgba(255,255,255,0.08);
-
-    transition:
-        transform 0.3s ease,
-        border-color 0.3s ease;
-}
-
-
-.info-card:hover {
-
-    transform:
-        translateY(-6px);
-
-    border-color:
-        rgba(139,92,246,0.6);
-}
-
-
-.info-icon {
-
-    width: 50px;
-
-    height: 50px;
-
-    display: flex;
-
-    align-items: center;
-
-    justify-content: center;
-
-    border-radius: 13px;
-
-    background:
-        rgba(139,92,246,0.12);
-
-    font-size: 22px;
-
-    margin-bottom: 20px;
-}
-
-
-.info-card h2 {
-
-    font-size: 18px;
-
-    margin-bottom: 10px;
-}
-
-
-.info-card p {
-
-    color: #888;
-
-    font-size: 13px;
-
-    line-height: 1.7;
-}
-
-
-/* =========================
-   TOAST
-========================= */
+/* TOAST */
 
 .toast {
 
@@ -533,9 +410,7 @@ main {
 }
 
 
-/* =========================
-   FOOTER
-========================= */
+/* FOOTER */
 
 footer {
 
@@ -554,9 +429,7 @@ footer {
 }
 
 
-/* =========================
-   TABLET
-========================= */
+/* TABLET */
 
 @media (max-width: 800px) {
 
@@ -580,9 +453,7 @@ footer {
 }
 
 
-/* =========================
-   MOBILE
-========================= */
+/*  MOBILE */
 
 @media (max-width: 550px) {
 
@@ -638,9 +509,7 @@ footer {
 }
 
 
-/* =========================
-   SMALL MOBILE
-========================= */
+/* SMALL MOBILE */
 
 @media (max-width: 350px) {
 

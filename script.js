@@ -10,9 +10,7 @@ const toast =
     document.getElementById("toast");
 
 
-// =================================
-// Generate Random HEX Color
-// =================================
+// Generate Random HEX Color //
 
 function randomColor() {
 
@@ -34,9 +32,7 @@ function randomColor() {
 }
 
 
-// =================================
-// Generate Palette
-// =================================
+// Generate Palette //
 
 function generatePalette() {
 
@@ -52,9 +48,7 @@ function generatePalette() {
 }
 
 
-// =================================
-// Create Color Card
-// =================================
+// Create Color Card // 
 
 function createColorCard(color) {
 
@@ -107,9 +101,7 @@ function createColorCard(color) {
 }
 
 
-// =================================
-// Copy Color
-// =================================
+// Copy Color //
 
 async function copyColor(color) {
 
@@ -147,9 +139,7 @@ async function copyColor(color) {
 }
 
 
-// =================================
-// Toast
-// =================================
+//  Toast // 
 
 let toastTimer;
 
@@ -171,10 +161,7 @@ function showToast(message) {
 }
 
 
-// =================================
-// Buttons
-// =================================
-
+//  Buttons // 
 generateBtn.addEventListener(
     "click",
     generatePalette
@@ -187,8 +174,6 @@ generateTop.addEventListener(
 );
 
 
-// =================================
-// Initial Palette
-// =================================
+// intial Palette // 
 
 generatePalette();
