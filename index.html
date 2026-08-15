@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Color Palette Generator</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+
+        <div class="logo">
+            <span>🎨</span>
+            PaletteLab
+        </div>
+
+        <button id="generateTop" class="small-btn">
+            Generate
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <!-- HERO -->
+
+        <section class="hero">
+
+            <div class="badge">
+                ✨ Creative Color Tool
+            </div>
+
+            <h1>
+                Create Beautiful
+                <span>Color Palettes.</span>
+            </h1>
+
+            <p>
+                Generate random color combinations,
+                copy HEX codes, and discover your next
+                perfect color palette.
+            </p>
+
+        </section>
+
+
+        <!-- PALETTE -->
+
+        <section class="palette-section">
+
+            <div id="palette" class="palette">
+
+                <!-- JavaScript will create colors here -->
+
+            </div>
+
+
+            <button id="generateBtn" class="generate-btn">
+                🎲 Generate New Palette
+            </button>
+
+        </section>
+
+
+        <!-- INFO -->
+
+        <section class="info-section">
+
+            <div class="info-card">
+
+                <div class="info-icon">
+                    🖱️
+                </div>
+
+                <h2>
+                    Click to Copy
+                </h2>
+
+                <p>
+                    Click any HEX code to copy
+                    the color directly to your clipboard.
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <div class="info-icon">
+                    🎨
+                </div>
+
+                <h2>
+                    Random Colors
+                </h2>
+
+                <p>
+                    Generate a completely new
+                    palette with one click.
+                </p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <div class="info-icon">
+                    ⚡
+                </div>
+
+                <h2>
+                    Fast & Simple
+                </h2>
+
+                <p>
+                    Built with pure JavaScript
+                    without external libraries.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- COPIED MESSAGE -->
+
+        <div id="toast" class="toast">
+            Color copied! 🎨
+        </div>
+
+    </main>
+
+
+    <footer>
+
+        <p>
+            Built with ❤️ using HTML, CSS & JavaScript
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
