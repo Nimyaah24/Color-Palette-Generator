@@ -94,7 +94,7 @@ async function copyColor(color) {
 
         await navigator.clipboard.writeText(color);
 
-        showToast(`${color} copied! 🎨`);
+        showToast(`${color} copied! `);
 
     } catch (error) {
 
@@ -111,7 +111,7 @@ async function copyColor(color) {
 
         input.remove();
 
-        showToast(`${color} copied! 🎨`);
+        showToast(`${color} copied! `);
     }
 }
 
