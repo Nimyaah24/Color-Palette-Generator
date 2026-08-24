@@ -1,16 +1,8 @@
 const palette = document.getElementById("palette");
-
-const generateBtn =
-    document.getElementById("generateBtn");
-
-const generateTop =
-    document.getElementById("generateTop");
-
-const toast =
-    document.getElementById("toast");
+const generateBtn = document.getElementById("generateBtn");
 
 
-// Generate Random HEX Color //
+// Generate Random HEX Color
 
 function randomColor() {
 
@@ -32,7 +24,7 @@ function randomColor() {
 }
 
 
-// Generate Palette //
+// Generate Palette
 
 function generatePalette() {
 
@@ -40,15 +32,14 @@ function generatePalette() {
 
     for (let i = 0; i < 5; i++) {
 
-        const color =
-            randomColor();
+        const color = randomColor();
 
         createColorCard(color);
     }
 }
 
 
-// Create Color Card // 
+// Create Color Card
 
 function createColorCard(color) {
 
@@ -71,11 +62,9 @@ function createColorCard(color) {
     const copyText =
         document.createElement("div");
 
-    copyText.className =
-        "copy-text";
+    copyText.className = "copy-text";
 
-    copyText.textContent =
-        "Click to copy";
+    copyText.textContent = "Click to copy";
 
 
     colorCard.appendChild(hex);
@@ -88,36 +77,26 @@ function createColorCard(color) {
     colorCard.addEventListener(
         "click",
         () => {
-
             copyColor(color);
-
         }
     );
 
 
-    palette.appendChild(
-        colorCard
-    );
+    palette.appendChild(colorCard);
 }
 
 
-// Copy Color //
+// Copy Color
 
 async function copyColor(color) {
 
     try {
 
-        await navigator.clipboard.writeText(
-            color
-        );
+        await navigator.clipboard.writeText(color);
 
-        showToast(
-            `${color} copied! 🎨`
-        );
+        showToast(`${color} copied! 🎨`);
 
     } catch (error) {
-
-        // Fallback
 
         const input =
             document.createElement("input");
@@ -132,26 +111,35 @@ async function copyColor(color) {
 
         input.remove();
 
-        showToast(
-            `${color} copied! 🎨`
-        );
+        showToast(`${color} copied! 🎨`);
     }
 }
 
 
-//  Toast // 
+// Toast
 
 let toastTimer;
 
 function showToast(message) {
 
+    let toast =
+        document.querySelector(".toast");
+
+    if (!toast) {
+
+        toast =
+            document.createElement("div");
+
+        toast.className = "toast";
+
+        document.body.appendChild(toast);
+    }
+
     toast.textContent = message;
 
     toast.classList.add("show");
 
-
     clearTimeout(toastTimer);
-
 
     toastTimer = setTimeout(() => {
 
@@ -161,19 +149,14 @@ function showToast(message) {
 }
 
 
-//  Buttons // 
+// Generate Button
+
 generateBtn.addEventListener(
     "click",
     generatePalette
 );
 
 
-generateTop.addEventListener(
-    "click",
-    generatePalette
-);
-
-
-// intial Palette // 
+// Initial Palette
 
 generatePalette();
