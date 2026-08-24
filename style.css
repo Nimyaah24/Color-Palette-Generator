@@ -91,7 +91,7 @@ main {
     display: grid;
 
     grid-template-columns:
-        repeat(5, 1fr);
+        repeat(6, 1fr);
 
     overflow: hidden;
 

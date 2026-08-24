@@ -30,7 +30,7 @@ function generatePalette() {
 
     palette.innerHTML = "";
 
-    for (let i = 0; i < 5; i++) {
+    for (let i = 0; i < 6; i++) {
 
         const color = randomColor();
 
